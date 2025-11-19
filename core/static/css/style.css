@@ -1,0 +1,1220 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: transparent;
+}
+nav{
+    display: flex;
+}
+.light{
+    margin-left: 150px;
+    margin-top: 15px;
+}
+.ray{
+    margin-left: 870px;
+    margin-top: 23px;
+}
+.channel{
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+.headlines{
+    background-color: red;
+    background-image: linear-gradient(black, red);
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #5b0202;
+}
+
+/* Style for the details element */
+details {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+}
+
+details summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Add a custom dropdown arrow */
+details summary::after {
+    content: '▼';
+    font-size: 12px;
+    margin-left: 5px;
+    color: white;
+}
+
+/* Rotate arrow when details is open */
+details[open] summary::after {
+    content: '▲';
+}
+
+/* Style for the dropdown menu */
+details > a {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 4px;
+    padding: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+.smartphone{
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin-top: 60px;
+    background-color: red;
+    font-size: 20px;
+}
+
+.profile-name {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+.logo{
+    text-decoration: none; 
+    font-size: 45px;
+    font-weight: bold;
+    color: red;
+    background: transparent;
+    
+}
+.mobile{
+    background-color: red;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 5px;
+}
+.box{
+    background-image: url('../image/landing.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+.geometry{
+    width: 600px;
+    height: 330px;
+    margin-top: 230px;
+    margin-left: 500px;
+    text-align: center;
+}
+.error{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: red;
+    border: 1px solid black;
+    height: 40px;
+    width: 400px;
+    border-radius: 15px;
+    margin-left: 550px;
+    text-align: center;
+    padding: 25px;
+}
+.success{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: green;
+    border: 1px solid black;
+    height: 40px;
+    width: 400px;
+    border-radius: 15px;
+    margin-left: 550px;
+    text-align: center;
+    padding: 25px;
+}
+.compass{
+    font-size: 65px;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+.scale{
+    font-size: 62px;
+    font-weight: bold;
+    padding: 0px;
+    margin: 0px;
+}
+.square{
+    font-size: 25px;
+  
+}
+.circle{
+    font-size: 18px;
+}
+.rectangle{
+    display: flex;
+}
+.pyramid{
+    width: 370px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+}
+.triangle{
+    width: 200px;
+    height: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    margin-left: 10px;
+    padding: 0px;
+}
+.system{
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.type{
+    font-size: 25px;
+    font-weight: bold;
+}
+.monitor{
+    display: flex;
+    flex-wrap: wrap;
+}
+.display{
+    height: 260px;
+    width: 200px;
+    margin-left: 30px;
+    position: relative;
+    margin-top: 20px;
+}
+.picture{
+    height: 250px;
+    width: 200px;
+    border-radius: 7px;
+    position: absolute;
+    padding: 0px;
+    margin: 0px;
+    object-fit: cover;
+}
+.number{
+    font-size: 150px;
+    position: absolute;
+    top: 40%;
+    font-weight: 900;
+    font-family:Gill Sans;
+    padding: 0px;
+    margin: 0px;
+}
+.tree{
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+.container{
+    display: flex;
+}
+.fruit{
+    height: 270px;
+    width: 300px;
+    margin: 5px;
+    border-radius: 20px;
+    background-color: #291329;
+}
+.root{
+    font-size: 27px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+.bough{
+    height: 50px;
+    width: 70px;
+    object-fit: cover;
+    margin-top: 10px;
+    margin-left: 200px;
+}
+.stem{
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #a59b9b;
+    font-size: 18px;
+}
+.heading{
+    padding-top: 70px;
+}
+.shop{
+    height: 100vh;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.accordian{
+    margin: 0px;
+    padding: 2px;
+}
+.accordian li label{
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    font-size: 25px;
+    background-color: #303030;
+    position: relative;
+}
+li{
+    list-style: none;
+}
+label::after{
+    content: "+";
+    font-size: 60px;
+    position: absolute;
+    right: 20px;
+    transition: transform .25s;
+}
+/* hide the native checkbox visually but keep it keyboard accessible */
+input[type = "checkbox"]{
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.accordian .content{
+    display: none;
+    background-color: #303030;
+    margin: 0px;
+    font-size: 25px;
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    padding-right: 30px;
+}
+.accordian input[type = "checkbox"]:checked + label + .content{
+    display: block;
+}
+.accordian input[type = "checkbox"]:checked + label::after{
+    transform: rotate(135deg);
+}
+.book{
+    height: 100vh;
+}
+.cover{
+    text-align: center;
+    font-size: 18px;
+}
+.author{
+    text-align: center;
+}
+.international{
+    height: 50px;
+    width: 550px;
+    background-color: black;
+    border-radius: 7px;
+    border: 1px solid white;
+    font-size: 17px;
+    padding-left: 15px;
+    color: white;
+}
+.science{
+    width: 210px;
+    height: 60px;
+    font-size: 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.science:hover{
+    background-color: #db0c0c;
+}
+.publication{
+    margin-top: 70px;
+}
+.call{
+    margin-left: 150px;
+    font-size: 18px;
+    color: silver;
+}
+.telephone{
+    text-decoration: underline;
+}
+.editor{
+    display: flex;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 70px;
+}
+.writer{
+    width: 300px;
+}
+.comment{
+    margin-top: 20px;
+    display: block;
+    text-decoration: underline;
+    color: silver;
+    cursor: pointer;
+}
+.index{
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.topic{
+    color: silver;
+}
+.satelite{
+    background-color: white;
+    color: black;
+    padding: 0px;
+    margin: 0px;
+}
+.corridor{
+    display: flex;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.cement{
+    font-size: 40px;
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    text-decoration: none;
+}
+.sand{
+    text-decoration: none;
+    float: right;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 900px;
+    font-weight: bold;
+}
+.sand:hover{
+    background-color: whitesmoke;
+    padding-top: 5px;
+    padding-right: 8px;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+.road{
+    width: 400px;
+    margin-left: 550px;
+    margin-top: 100px;
+}
+.toll{
+    margin-left: 30px;
+}
+.bridge{
+    margin-left: 30px;
+    color: #504747;
+    font-size: 18px;
+}
+.highway{
+    height: 50px;
+    width: 320px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 17px;
+    padding-left: 15px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.stone{
+    text-align: center;
+}
+.express{
+    padding-left: 140px;
+    padding-top: 10px;
+    padding-right: 140px;
+    padding-bottom: 10px;
+    background-color: red;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 30px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+}
+.big{
+    width: 400px;
+    margin-left: 550px;
+    margin-bottom: 200px;
+}
+.beam{
+    text-align: center;
+    font-size: 17px;
+}
+.curve{
+    background-color: #d3cbcb;
+    padding-left: 100px;
+    padding-top: 10px;
+    padding-right: 100px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-left: 30px;
+    border: none;
+}
+.plaza{
+    font-size: 17px;
+    text-align: center;
+}
+.line{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    font-size: 17px;
+}
+.line:hover{
+    text-decoration: underline;
+}
+.vehicle{
+    margin-left: 30px;
+}
+.keyboard{
+    background-color: whitesmoke;
+    height: 300px;
+    padding: 0px;
+}
+.lock{
+    margin-left: 150px;
+    padding-top: 70px;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+.chain{
+    display: flex;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.security{
+    width: 350px;
+}
+.secure{
+    display: block;
+    text-decoration: underline;
+    margin: 15px;
+}
+.master{
+    background-image: radial-gradient(
+    circle at 0 0, 
+    rgba(233, 0, 0, 0.4), 
+    rgba(255, 0, 0, 0) 45% 
+  );
+}
+.school{
+    text-decoration: none;
+    color: red;
+    font-size: 40px;
+    margin-left: 150px;
+    font-weight: bold;
+}
+.chalk{
+    width: 450px;
+    margin-left: 550px;
+    margin-top: 120px;
+}
+.blackboard{
+    width: 450px;
+    height: 50px;
+    background-color: black;
+    border: 1px solid silver;
+    border-radius: 7px;
+    font-size: 17px;
+    padding-left: 10px;
+    color: white;
+    margin-top: 10px;
+}
+.exam{
+    width: 450px;
+    height: 53px;
+    background-color: red;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    border-radius: 7px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.section{
+    font-size: 35px;
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+.division{
+    color: silver;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.senior{
+    margin-left: 550px;
+}
+.junior{
+    display: block;
+    color: white;
+    text-decoration: underline;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.junior:hover{
+    color: silver;
+    cursor: pointer;
+}
+.subject{
+    margin-left: 550px;
+}
+.math{
+    font-size: 14px;
+    color: silver;
+    margin-bottom: 0px;
+}
+.brain{
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.hand{
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.finger{
+    font-size: 50px;
+    text-align: center;
+}
+.eye{
+    text-decoration: none;
+    color: white;
+}
+.head{
+    height: 220px;
+    width: 200px;
+    background-color: red;
+    background-image: linear-gradient(black 15%, red);
+    border: 3px solid #8e1111;
+    border-radius: 10px;
+    margin: 30px;
+}
+.veins{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 150px;
+    margin-right: 150px;
+    align-items: center;
+    justify-content: center;
+}
+.nerve{
+    font-size: 200px;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+.pulse{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 0px;
+}
+.bone{
+    height: 100px;
+    margin-top: 70px;
+    text-align: center;
+    justify-content: center;
+}
+.cell{
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    border: 1px solid white;
+    padding: 15px;
+    border-radius: 15px;
+}
+.cell:hover{
+    padding: 15px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    border-radius: 15px;
+}
+.skin{
+    font-size: 120px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    margin: 0px;
+    padding: 10px 50px 10px 50px;
+    border: 5px solid white;
+    border-radius: 50px;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+.skin:hover{
+    color: #7c0c0c;
+}
+.mouth{
+    text-align: center;
+    margin-top: 40px;
+    padding: 0px;
+}
+.field{
+    margin-top: 30px;
+}
+.ground{
+    text-decoration: none;
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 100px;
+}
+.net{
+    background-color: #1d1a1a;
+    width: 800px;
+    margin-left: 350px;
+    margin-top: 70px;
+    padding: 30px;
+}
+.refery{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    text-align: center;
+}
+.score{
+    text-align: center;
+    font-size: 20px;
+}
+.player{
+    width: 800px;
+}
+.goal{
+    display: flex;
+}
+.pitch{
+    width: 70px;
+    height: 60px;
+    margin: 25px;
+}
+.run{
+    height: 60px;
+    width: 70px;
+    object-fit: cover;
+}
+.football{
+    width: 600px;
+    height: 60px;
+    background-color: #1d1a1a;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: white;
+    font-size: 20px;
+    padding-left: 15px;
+}
+select{
+    width: 700px;
+    height: 50px;
+    background-color: #1d1a1a;
+    color: white;
+    padding-left: 20px;
+    padding-left: 20px;
+    font-size: 20px;
+    margin-left: 30px;
+    border-radius: 10px;
+    appearance: none;
+}
+.zebra{
+    background-color: blue;
+    width: 700px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.stadium{
+    width: 700px;
+    height: 60px;
+    margin-left: 30px;
+    margin-top: 20px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.stadium:hover{
+    background-color: #655858;
+}
+.uniform{
+    margin-top: 30px;
+}
+.jersy{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-left: 350px;
+    margin-top: 30px;
+}
+.enterprise{
+    margin-top: 20px;
+    margin-left: 70px;
+}
+.corporate{
+    text-decoration: none;
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+}
+.price{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+.sector{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    margin-left: 50px;
+}
+.sector:hover{
+    font-size: 40px;
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 15px;
+    border-radius: 50%;
+    background-color: #3d3838;
+}
+.company{
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+}
+.business{
+    height: 240px;
+    background-color: #3d3838;
+    border-radius: 30px;
+    align-content: center;
+    display: flex;
+    margin: 15px;
+}
+.product{
+    height: 200px;
+    width: 250px;
+    background-color: red;
+    background-image: linear-gradient(black, red);
+    border-radius: 30px;
+    margin: 25px;
+    text-align: center;
+}
+.manufacture{
+    font-size: 190px;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+.strategy{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 50px;
+}
+.market{
+    margin-left: 300px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.consumer{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 15px 20px 15px 20px;
+    border: 2px solid green;
+    border-radius: 20px;
+}
+.consumer:hover{
+    font-weight: bold;
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: #2f8d2f;
+    transition: 0.5s ease;
+}
+.seller{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 40px;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px 15px 20px;
+}
+.seller:hover{
+    border: 1px solid red;
+    border-radius: 20px;
+    background-color: red;
+}
+.paper{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+.document{
+    text-decoration: none;
+    font-size: 50px;
+    color: red;
+    font-weight: bold;
+    margin-left: 30px;
+}
+.original{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent;
+    margin-left: 150px;
+}
+.xerox{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.typewriter{
+    margin-top: 30px;
+}
+.computer{
+    display: flex;
+    width: 50px;
+    background-color: transparent;
+    border: none;
+}
+.signature{
+    width: 350px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 20px;
+    margin-left: 30px;
+    background-color: transparent;
+    padding-left: 20px;
+    color: white;
+    margin-top: 10px;
+}
+.seal{
+    height: 40px;
+    width: 50px;
+    margin-left: 40px;
+}
+.authority{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.organisation{
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    margin: 0px;
+    padding: 0px;
+    margin-left: 25px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.organisation:hover{
+    border: 3px solid red;
+    padding: 0px;
+    margin: 0px;
+    margin-left: 25px;
+}
+.hero{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* crop without blurring */
+    object-position: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden; /* improve rendering */
+}
+
+.hero-inner{
+    position: relative; /* place content above the image */
+    z-index: 2;
+}
+
+/* Remove default top spacing when .paper/.document are used inside the hero */
+.hero .paper{
+    margin-top: 0;
+}
+.hero .document{
+    margin-top: 0;
+}
+.reader{
+    width: 450px;
+    margin-top: 120px;
+    margin-left: 40px;
+}
+.attende{
+    font-size: 50px;
+}
+.stenograph{
+    height: 120px;
+    width: 450px;
+    margin: 0px;
+    margin-left: 40px;
+}
+.boss{
+    font-size: 17px;
+}
+.building{
+    height: 80px;
+    margin-top: 30px;
+    display: flex;
+    background-color: transparent;
+}
+.plan{
+    text-decoration: none;
+    font-size: 15px;
+    background-color: red;
+    color: white;
+    border: 1px solid red;
+    border-radius: 5px;
+    margin-left: 35px;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    line-height: 40px;
+    margin-right: 20px;
+}
+.plan:hover{
+    font-weight: bold;
+}
+.design{
+    text-decoration: none;
+    font-size: 15px;
+    height: 50px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: #575353;
+    text-align: center;
+    color: white;
+    line-height: 40px;
+}
+.design:hover{
+    font-weight: bold;
+}
+.super{
+    height: 100vh;
+}
+.cartoon{
+    margin-left: 150px;
+}
+.man{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    justify-content: center;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.direct{
+    width: 350px;
+    height: 250px;
+    border: 2px solid white;
+    border-radius: 15px;
+}
+.comic{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.aviation{
+    height: 100%;
+    position: relative;
+}
+.runway{
+    height: 100vh;
+    width: 99vw;
+    position: relative;
+    object-fit: cover;
+}
+.passenger{
+    text-decoration: none;
+    color: red;
+    font-size: 45px;
+    font-weight: bold;
+    margin-left: 40px;
+}
+.alchemist{
+    position: absolute;
+    top: 0px;
+    width: 100%;
+}
+.philosophy{
+    position: absolute;
+    top: 220px;
+    width: 400px;
+    margin-left: 50px;
+}
+.life{
+    font-size: 50px;
+}
+.struggle{
+    position: absolute;
+    top: 550px;
+    margin-left: 50px;
+    width: 400px;
+}
+.lifelong{
+    text-decoration:  none;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+    padding: 15px 40px 15px 40px;
+    border-radius: 10px;
+}
+.lifelong:hover{
+    font-weight: bold;
+}
+.principle{
+    height: 100vh;
+}
+.jute{
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+}
+.production{
+    margin-left: 150px;
+}
+.roll{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.rock{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.explorer{
+    justify-items: center;
+}
+.discover{
+    border: 2px solid white;
+    border-radius: 15px;
+    height: 380px;
+}
+.ship{
+    border-radius: 15px;
+}
+.relation{
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.mapping{
+    text-decoration: none;
+    color: white;
+}
+.island{
+    margin-left: 800px;
+}
+.dock{
+    font-size: 40px;
+    margin-left: 150px;
+    margin-bottom: 0px;
+    height: 60px;
+    width: 60px;
+    padding-left: 7px;
+}
+.dock:hover{
+    font-size: 60px;
+    font-weight: bold;
+    background-color: #373030;
+    border-radius: 30px;
+    padding-left: 20px;
+    height: 90px;
+    width: 70px;
+    border-radius: 50%;
+    margin-bottom: 0px;
+}
+.sun{
+    margin-left: 150px;
+    margin-right: 150px;
+    justify-items: center;
+}
+.moon{
+    width: 450px;
+    border: 2px solid white;
+    border-radius: 25px;
+    margin: 40px;
+}
+.star{
+    text-align: center;
+    font-weight: bold;
+}
+.planet{
+    margin: 20px;
+}
+.village{
+    background-color: pink;
+    margin-bottom: 10px;
+}
+.universe{
+    text-decoration: none;
+    color: white;
+    float: right;
+    border: 2px solid blue;
+    padding: 5px 10px 5px 10px;
+    border-radius: 15px;
+}
+.universe:hover{
+    background-color: blue;
+}
+.galaxy{
+    text-decoration: none;
+    color: white;
+    float: right;
+    border: 2px solid red;
+    padding: 5px 10px 5px 10px;
+    border-radius: 15px;
+}
+.galaxy:hover{
+    background-color: red;
+}
+

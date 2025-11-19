@@ -1,0 +1,27 @@
+{%  extends 'core/base.html' %}
+{%  load static  %}
+{%  block title  %}Movie Detail{%  endblock  %}
+{%  block content   %}
+
+
+<div class = "aviation">
+    <img src = "{{movies.image.url}}" class = "runway">
+    <div class = "alchemist">
+        <a href = "{% url 'home'  %}" class = "passenger">NETFLIX</a>
+    </div>
+    <div class = "philosophy">
+        <p class = "life">{{movies.title}}</p>
+        <p>{{movies.description | truncatechars:200 }}</p>
+    </div>
+    <div class = "struggle">
+        <a href = "{% url 'play' movies.pk %}" class = "lifelong">Play</a>
+    </div>
+</div>
+
+<div class = "principle">
+    <h1 class = "production">Description</h1>
+    <p class = "jute">{{movies.description}}</p>
+</div>
+
+
+{%  endblock  %}

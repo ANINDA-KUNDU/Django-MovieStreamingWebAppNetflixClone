@@ -1,0 +1,82 @@
+{%  extends 'core/base.html' %}
+{%  load static  %}
+{%  block title  %}Watch{% endblock   %}
+{%  block content  %}
+
+
+<div style = "background-image: url('{{movies.image.url}}'); background-size: cover; background-repeat: no-repeat;object-fit: cover;" class = "hero">
+    <div class = "paper">
+        <div>
+            <ul>
+                <a href = "{% url 'home' %}" class = "document">NETFLIX</a>
+            </ul>
+        </div>
+        <div>
+            <ul class = "typewriter">
+                <a href = "{%  url 'home' %}" class = "xerox">Home</a>
+                <a class = "xerox">Movie</a>
+            </ul>
+        </div>
+        <div class = "original">
+            <ul>
+                <form method = "GET" action = "/search">
+                    {%  csrf_token %}
+                    <div>
+                        <input type = "search" name = "search" placeholder = "search movies" class = "signature">
+                    </div>
+                </form>
+            </ul>
+        </div>
+        <div class = "paper">
+            <div>
+                <ul class = "typewriter">
+                    <details>
+                        <summary><img src ="{% static 'image/picture2.jpg'  %}" class = "seal"></summary>
+                            <a href = "{% url 'logout'  %}" class = "mobile">Logout</a>
+                    </details>
+                </ul>
+            </div>
+            <div>
+                <ul class = "typewriter">
+                    <p class = "authority">{{profiles.age | upper }}</p>
+                </ul>
+            </div>
+            <div>
+                <div class = "typewriter">
+                    <div class = "computer">
+                        <a href = "{% url 'notification' profiles.pk %}">
+                            <img src = "{% static 'image/notification.jpg'  %}" alt = "Image of notification" class = "organisation">
+                        </a>
+                        <p>{{notifications.count}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class = "reader">
+        <p class = "attende">{{movies.title}}</p>
+    </div>
+    <div class = "stenograph">
+        <p class = "boss">{{movies.description | truncatechars:200}}</p>
+    </div>
+    <div class = "building">
+        <a  href = "{% url 'play' movies.pk  %}" class = "plan">Play</a>
+        <a href = "{%  url 'movie_detail' movies.pk  %}" class = "design">More Info</a>
+    </div>
+</div>
+
+<div class = "super">
+    <h1 class = "cartoon">Top Movies</h1>
+    <div class = "man">
+        {% for film in films  %}
+        <a href = "{%  url 'movie_detail' film.pk %}">
+            <div class = "direct">
+                <img src = "{{film.image.url}}" alt = "the image of the movies" class = "comic">
+            </div>
+        </a>
+        {%  endfor %}
+    </div>
+</div>
+
+
+{%  endblock  %}

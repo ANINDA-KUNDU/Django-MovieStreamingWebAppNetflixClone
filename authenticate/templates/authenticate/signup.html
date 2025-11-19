@@ -1,0 +1,78 @@
+{%  extends 'core/base.html'   %}
+{%  load static %}
+{%  block title  %}Signup Page{% endblock  %}
+{%  block content  %}
+
+<div class = "satelite">
+    <div class = "corridor">
+        <a href = "{% url 'home'  %}" class = "cement">NETFLIX</a>
+        <a href = "{%  url 'signup' %}" class = "sand">Sign up</a>
+    </div>
+
+
+    <div>
+        {% if messages  %}
+            {% for message in messages  %}
+                {%  if message.tags == 'success' %}
+                    <p class = "error">{{message}}</p>
+                {%  else %}
+                    <p class = "success">{{message}}</p>
+                {%  endif  %}
+            {%  endfor %}
+        {%  endif  %}
+    </div>
+    
+    <div>
+        <form method = "POST" class = "road">
+            {% csrf_token  %}
+            <h1 class = "toll">Welcome back! Joining Netflix is easy.</h1>
+            <p class = "bridge">Sign in and you would be watching in no time.</p>
+            <div>
+                <input type = "text" name = "first_name" placeholder = "First Name" class = "highway">
+            </div>
+            <div>
+                <input type = "text" name = "username" placeholder = "Username" class = "highway">
+            </div>
+            <div>
+                <input type = "email" name = "email" placeholder = "email" class = "highway" value="{{ email|default:'' }}">
+            </div>
+            <div>
+                <input type = "password" name = "password" placeholder = "password" class = "highway">
+            </div>
+            <p class = "stone">Message and data rates may apply</p>
+            <button type = "submit" class = "express">Sign In</button>
+        </form>
+        <div class = "big">
+            <p class = "beam">OR</p>
+            <button class = "curve">Use a Sign-in code</button>
+            <p class = "plaza">New to Netflix?<a href = "{% url 'signup'  %}" class = "line">Sign up Now.</a></p>
+            <p class = "vehicle">This page is protected by Aninda reCAPTURE to ensure you are not a bot</p>
+        </div>
+    </div>
+
+
+    <div class = "keyboard">
+        <p class = "lock">Questions?Call 000-800-919-1743(Toll-Free)</p>
+        <div class = "chain">
+            <div class = "security">
+                <a class = "secure">FAQ</a>
+                <a class = "secure">Cookie Preferences</a>
+            </div>
+            <div class = "security">
+                <a class = "secure">Help Center</a>
+                <a class = "secure">Corporate Information</a>
+            </div>
+            <div class = "security">
+                <a class = "secure">Terms of Use</a>
+            </div>
+            <div class = "security">
+                <a class = "secure">Privacy</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+{%  endblock  %}

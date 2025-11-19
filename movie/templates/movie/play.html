@@ -1,0 +1,12 @@
+{% extends 'core/base.html'   %}
+{% load static   %}
+{%  block title  %}Play{% endblock  %}
+{%  block content   %}
+
+
+<div class = "roll">
+    <video src = "{{play.file.url}}" class = "rock" controls autoplay></video>
+</div>
+
+
+{%  endblock  %}

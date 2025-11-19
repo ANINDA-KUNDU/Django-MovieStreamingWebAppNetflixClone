@@ -1,0 +1,155 @@
+{%  extends 'core/base.html' %}
+{%  load static %}
+{%  block title %}home{%  endblock %}
+{%  block content %}
+
+<div>
+    <div class = "box">
+        {%  include 'core/partials/header.html' %}
+
+        <div class = "geometry">
+            <div>
+                {% if messages  %}
+                    {%  for message in messages  %}
+                        {%  if message.tags == 'error'  %}
+                            <p class = "error">{{message}}</p>
+                        {% else  %}
+                            <p>{{message}}</p>
+                        {%  endif %}
+                    {%  endfor   %}
+                {%  endif    %}
+            </div>
+
+            <p class = "compass">Unlimited movies,</p>
+            <p class = "scale">shows, and more.</p>
+            <p class = "square">Starts at &#8377;149.Cancel at anytime.</p>
+            <div>
+                <form method = "POST" action="{% url 'go_to_signup' %}">
+                    <p class = "circle">Ready to watch?Enter your email to create or restart your membership.</p>
+                    {% csrf_token  %}
+                    <div class = "rectangle">
+                        <input type = "email" name = "started" placeholder = "Email address" class = "pyramid">
+                        <button type = "submit" class = "triangle">Get Started ></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+   <div class = "system">
+        <p class = "type">Trending now</p>
+        <div class = "monitor">
+            {%  for movie in movies %}
+            <div class = "display">
+                <img src = "{{movie.image.url}}" alt = "Image of the trending pic" class = "picture">
+                <p class = "number">{{movie.id}}</p>
+            </div> 
+            {%  endfor   %}
+        </div>
+    </div>
+
+
+    <div class = "tree">
+        <h2>More reasons to join</h2>
+        <div class = "container">
+            <div class = "fruit">
+                <p class = "root">Enjoy on your Tv</p>
+                <p class = "stem">Watch on smart tv's, playstation, xbox, chromecast, Apple TV, blueray players and more.</p>
+                <img src = "{% static 'image/tv.jpg'  %}" alt = "logo of tv" class = "bough">
+            </div>
+            <div class = "fruit">
+                <p class = "root">Download your shows to watch offline</p>
+                <p class = "stem">Save your favourites easily and always have something to watch.</p>
+                <img src = "{% static 'image/arrow 1.png'  %}" alt = "logo of tv" class = "bough">
+            </div>
+            <div class = "fruit">
+                <p class = "root">Watch everywhere</p>
+                <p class = "stem">Stream unlimited movies and TV shows on your phone, tablet, laptop and Tv.</p>
+                <img src = "{% static 'image/telescope.jpg'  %}" alt = "logo of tv" class = "bough">
+            </div>
+            <div class = "fruit">
+                <p class = "root">Create profiles for kids</p>
+                <p class = "stem">Send kids on adventures with their favourite characters in a space just made for them - free with your membership.</p>
+                <img src = "{% static 'image/avatar1.png'  %}" alt = "logo of tv" class = "bough">
+            </div>
+        </div>
+    </div>
+
+
+    <div class = "shop">
+        <div class = "faq">
+            <h2 class = "heading">Frequently Asked Questions</h2>
+            <ul class = "accordian">
+                <li>
+                    <input type="checkbox" id="first">
+                    <label for="first">What is Netflix?</label>
+                    <div class="content">
+                        <p>Netflix is a streaming service that offers a wide range of award-winning TV shows, movies, anime, documentaries and more - on thousands of internet connected devices. </p>
+                        
+                        <p>You can watch as much as you want, whenever you want, without a single ad - all for one low monthly price.There's always something new to discover, and new TV shows and movie shows added every week!</p>
+                    </div>
+                </li>
+            </ul>
+            <ul class = "accordian">
+                <li>
+                    <input type = "checkbox" id = "second">
+                    <label for="second">How much does Netflix cost?</label>
+                    <div class = "content">
+                        <p>Watch Netflix on your smartphone, tablet, Smart TV,laptop or streaming device all for one fixed monthly fee. Plan range from &#8377;149 to &#8377;649 a month. No extra costs, no contracts.</p>
+                    </div>
+                </li>
+            </ul>
+            <ul class = "accordian">
+                <li>
+                    <input type = "checkbox" id = "third">
+                    <label for="third">Where can I watch?</label>
+                    <div class = "content">
+                        <p>Watch anywhere, anytime.Sign in with your Netflix account to watch instantly on the web at netflix.com.from your personal computer or any internet-connected device that offers Netflix app, including smart TV, smartphones, tablets, straming media players and game console.</p>
+                        <p>You can also download your favourite shows with ios and Android. Use downloads to watch while you are on the go and without internet connections. Take Netflix with you anywhere.</p>
+                    </div>
+                </li>
+            </ul>
+            <ul class = "accordian">
+                <li>
+                    <input type = "checkbox" id = "fourth">
+                    <label for="fourth">How do I cancel?</label>
+                    <div class = "content">
+                        <p>Netflix is flexible. There are no annoying contracts and commitments. You acn easily cancel your account online on two clicks. There are no cancelletion fee- start or stop your account anytime.</p>
+                    </div>
+                </li>
+            </ul>
+            <ul class = "accordian">
+                <li>
+                    <input type = "checkbox" id = "fifth">
+                    <label for="fifth">What can I watch on Netflix?</label>
+                    <div class = "content">
+                        <p>Netflix has an extensive library of feature films, documentary, shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+                    </div>
+                </li>
+            </ul>
+            <ul class = "accordian">
+                <li>
+                    <input type = "checkbox" id = "sixth">
+                    <label for="sixth">Is Netflix good for kids?</label>
+                    <div class = "content">
+                        <p>The Netflix kids experience is includeed in your membership to give parents control while kids enjoy family-friendly TV shows and films in their own space.</p>
+                        <p>Kids profiles comes with PIN-protected parental controls that lets you restrict maturity rating of content kids can watch and block specific titles you don't want kids to see.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+
+    <div>
+        {% include 'core/partials/footer.html'  %}
+    </div>
+
+
+
+</div>
+
+
+
+{% endblock  %} 

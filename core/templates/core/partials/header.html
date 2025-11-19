@@ -1,0 +1,21 @@
+{% load static  %}
+<header>
+    <nav>
+        <div class = "light">
+            <a href = "{%  url 'home' %}" class = "logo">NETFLIX</a>
+        </div>
+        <div class = "ray">
+            {%  if user.is_authenticated %}
+                <div class = "channel">
+                    <details>
+                        <summary><div class = "headlines">{{request.user.username | slice:":1" | upper }}</div></summary>
+                        <a href = "{%  url 'logout' %}" class = "mobile">Logout</a>
+                        <a href = "{% url 'profile_page'  %}" class = "smartphone">Profiles</a>
+                    </details>
+                </div>
+            {%  else %}
+                <a href = "{% url 'login'  %}" class = "mobile">Sign in</a>
+            {%  endif %}
+        </div>
+    </nav>
+</header>

@@ -1,0 +1,47 @@
+{%  extends 'core/base.html'  %}
+{%  load static  %}
+{%  block title  %}Manage Profiles{%  endblock  %}
+{%  block content  %}
+
+
+<div class = "enterprise">
+    <a href = "{% url 'home'  %}" class = "corporate">NETFLIX</a>
+</div>
+
+<h1 class = "price">Manage your profile</h1>
+
+<a href = "{% url 'profile_page'  %}" class = "sector">&larr;</a>
+
+
+{% if messages  %}
+    {% for message in messages   %}
+        {%  if message.tags == 'errors'  %}
+            <p class = "error">{{message}}</p>
+        {% else  %}
+            <p class = "success">{{message}}</p>
+        {%   endif   %}
+    {% endfor  %}
+{% endif   %}
+
+
+<div>
+    <div class = "company">
+        {%  for profile in profiles  %}
+            <div class = "business">
+                <div class = "product">
+                    <p class = "manufacture">{{profile.name | slice:":1"}}</p>
+                </div>
+                <div>
+                    <p class = "strategy">{{profile.name}}</p>
+                </div>
+                <div class = "market">
+                    <a href = "{% url 'update_profile' profile.pk %}" class = "consumer">Update Profile</a>
+                    <a href = "{%  url 'delete_profile' profile.pk  %}" class = "seller">Delete</a>
+                </div>
+            </div>
+        {%  endfor  %}
+    </div>
+</div>
+
+
+{% endblock  %}

@@ -1,0 +1,49 @@
+{%  extends 'core/base.html'  %}
+{%  load static %}
+{%  block title  %}Login Page{%  endblock  %}
+{%  block content  %}
+
+<div class = "master">
+    <div>
+        <a href = "{% url 'home'  %}" class = "school">NETFLIX</a>
+    </div>
+    <div>
+        <div>
+            {% if messages  %}
+                {%  for message in messages  %}
+                    {%  if message.tags == 'error' %}
+                        <p class = "error">{{message}}</p>
+                    {%  else %}
+                        <p class = "success">{{message}}</p>
+                    {%  endif %}
+                {%  endfor %}
+            {% endif   %}
+        </div>
+        <form method = "POST" class = "chalk">
+            <p class = "section">Enter your info to sign in</p>
+            <p class = "division">or get started with a new account.</p>
+            {%  csrf_token %}
+            <div>
+                <input type = "text" name = "username" placeholder = "Username" class = "blackboard">
+            </div>
+            <div>
+                <input type = "password" name = "password" placeholder = "password" class = "blackboard">
+            </div>
+            <button type = "submit" class = "exam">Continue</button>
+        </form>
+        <div class = "senior">
+            <p>Get Help v</p>
+            <a class = "junior">Forget email or mobile number?</a>
+            <a class = "junior">Learn more about sign-in</a>
+        </div>
+        <div class = "subject">
+            <p class = "math">This page is protected by Aninda reCAPTURE to ensure you are not a bot.</p>
+            <a>Learn more</a>
+        </div>
+    </div>
+
+</div>
+
+
+
+{% endblock   %}

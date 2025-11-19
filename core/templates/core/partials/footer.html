@@ -1,0 +1,58 @@
+{%  load static %}
+
+<footer>
+    <div class = "book">
+            <div class = "page">
+                <p class = "cover">Ready to watch? Enter your email to create or restart your membership</p>
+                <form method = "POST" action = "{% url 'go_to_signup'  %}">
+                    {% csrf_token %}
+                    <div class = "author">
+                        <input type = "text" name = "started" placeholder = "Email address" class = "international">
+                        <button type = "submit" class = "science">Get Started ></button>
+                    </div>
+                </form>
+            </div>
+            
+
+            <div class = "publication">
+                <p class = "call">Questions? Call <span class = "telephone">000-800-919-1743</span></p>
+            </div>
+
+
+            <div class = "editor">
+                <div class = "writer">
+                    <a class = "comment">FAQ</a>
+                    <a class = "comment">Investor Relations</a>
+                    <a class = "comment">Privacy</a>
+                    <a class = "comment">Speed Test</a>
+                </div>
+                <div class = "writer">
+                    <a class = "comment">Help Centers</a>
+                    <a class = "comment">Jobs</a>
+                    <a class = "comment">Cookie Preferences</a>
+                    <a class = "comment">Leagal Notices</a>
+                </div>
+                <div class = "writer">
+                    <a class = "comment">Account</a>
+                    <a class = "comment">Ways To Watch</a>
+                    <a class = "comment">Corporate Information</a>
+                    <a class = "comment">Only on Netflix</a>
+                </div>
+                <div class = "writer">
+                    <a class = "comment">Media Centers</a>
+                    <a class = "comment">Terms of Use</a>
+                    <a class = "comment">Contact Us</a>
+                </div>
+            </div>
+
+
+            <div class = "index">
+                <p class = "topic">Netflix Aninda</p>
+            </div>
+
+
+            <div class = "index">
+                <p class = "topic">&copy; All rights are reserved by ANINDA KUNDU {% now 'Y' %}</p>
+            </div>
+        </div>
+</footer>

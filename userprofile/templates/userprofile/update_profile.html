@@ -1,0 +1,59 @@
+{%  extends 'core/base.html'  %}
+{%  load static  %}
+{%  block title  %}Update Profile{% endblock  %}
+{%  block content  %}
+
+<div>
+    <div class = "field">
+        <a href = "{% url 'home'  %}" class = "ground">NETFLIX</a>
+    </div>
+
+    
+    {%  if messages  %}
+        {%  for message in messages  %}
+            {% if message.tags == 'error'  %}
+                <p class = "error">{{message}}</p>
+            {%  else %}
+                <p class = "sucess">{{message}}</p>
+            {% endif   %}
+        {%  endfor  %}
+    {%  endif   %}
+
+
+    <div class = "net">
+        <p class = "refery">Update your profile</p>
+        <p class = "score">Update a profile for another person watching netflix.</p>
+        <div>
+            <form method = "POST" class = "player">
+                {%  csrf_token  %}
+                <div class = "goal">
+                    <div class = "pitch">
+                        <img src = "{% static 'image/picture2.jpg'  %}" class = "run">
+                    </div>
+                    <div>
+                        <input type = "text" name = "update_profile" placeholder = "name" class = "football" value = "{{profiles.name}}">
+                    </div>
+                </div>
+                <div>
+                    <select name = "age_type">
+                        <option value = "all"  class = "zebra">{{profiles.age}}</option>
+                        <option value = "kids" class = "zebra">KIDS</option>
+                        <option value = "All" class = "zebra">ALL</option>
+                    </select>
+                </div>
+                <button type = "submit" class = "stadium">Save</button>
+                <div class = "uniform">
+                    <a href = "{% url 'profile_page' %}" class = "jersy">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+</div>
+
+
+
+
+
+{%  endblock  %}

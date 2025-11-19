@@ -1,0 +1,32 @@
+{%  extends 'core/base.html' %}
+{%  load static  %}
+{%  block title  %}Notification{% endblock   %}
+{%  block content  %}
+
+<div>
+    <div>
+        <a href = "{% url 'watch' profiles.pk  %}" class = "passenger">NETFLIX</a>
+    </div>
+</div>
+
+<h1>Notifications</h1>
+
+<div class = "sun">
+    {% for notification in notifications  %}
+        <div class = "moon">
+            <p class = "star">{{notification.title}}</p>
+            <p class = "planet">{{notification.body}}</p>
+            <div class = "village">
+                {% if notification.status == True  %}
+                    <a href = "{% url 'delete_notification' notification.pk  %}" class = "galaxy">Delete</a>
+                {% else  %}
+                    <a href = "{% url 'update_notification' notification.pk  %}" class = "universe">Got it</a>
+                {%  endif  %}
+            </div>
+        </div>
+    {% endfor  %}
+</div>
+
+
+
+{%  endblock   %}

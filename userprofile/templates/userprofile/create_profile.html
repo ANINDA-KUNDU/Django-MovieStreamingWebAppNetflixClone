@@ -1,0 +1,58 @@
+{%  extends 'core/base.html'  %}
+{%  load static  %}
+{%  block title  %}Create Profile{%  endblock %}
+{%  block content %}
+
+
+<div>
+    <div class = "field">
+        <a href = "{% url 'home'  %}" class = "ground">NETFLIX</a>
+    </div>
+
+    
+    {%  if messages  %}
+        {%  for message in messages  %}
+            {% if message.tags == 'error'  %}
+                <p class = "error">{{message}}</p>
+            {%  else %}
+                <p class = "success">{{message}}</p>
+            {% endif   %}
+        {%  endfor  %}
+    {%  endif   %}
+
+
+    <div class = "net">
+        <p class = "refery">Add a profile</p>
+        <p class = "score">Add a profile for another person watching netflix.</p>
+        <div>
+            <form method = "POST" class = "player">
+                {%  csrf_token  %}
+                <div class = "goal">
+                    <div class = "pitch">
+                        <img src = "{% static 'image/picture2.jpg'  %}" class = "run">
+                    </div>
+                    <div>
+                        <input type = "text" name = "add_profile" placeholder = "name" class = "football">
+                    </div>
+                </div>
+                <div>
+                    <select name = "age_type">
+                        <option value = "All"  class = "zebra">All</option>
+                        <option value = "Kids" class = "zebra">Kids</option>
+                    </select>
+                </div>
+                <button type = "submit" class = "stadium">Save</button>
+                <div class = "uniform">
+                    <a href = "{% url 'profile_page' %}" class = "jersy">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+</div>
+
+
+
+
+{%  endblock  %}

@@ -1,0 +1,37 @@
+{%  extends 'core/base.html'  %}
+{%  load static  %}
+{%  block title   %}Search{% endblock  %}
+{%  block content  %}
+
+<div class = "paper">
+    <div>
+        <a href = "{% url 'home'  %}" class = "passenger">NETFLIX</a>
+    </div>
+    <div class = "island">
+        <form method = "GET" action = "/search">
+            {% csrf_token  %}
+            <div>
+                <input type = "search" name = "search" placeholder = "Search name of the movie" class = "signature">
+            </div>
+
+        </form>
+    </div>
+</div>
+<h1>Search for "{{search}}"</h1>
+<a href = "{% url 'watch' request.user.pk  %}" class = "mapping">
+    <p class = "dock">&larr;</p>
+</a>
+<div class = "explorer">
+{% for movie in movies  %}
+    <a href = "{% url 'movie_detail'  movie.pk %}" class = "mapping">
+    <div class = "discover">
+        <img src ="{{movie.image.url}}" alt = "picture of movie" class = "ship">
+        <p class = "relation">{{movie.title}}</p>
+    <div>
+    </a>
+{% endfor  %}
+</div>
+
+
+
+{% endblock  %}

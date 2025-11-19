@@ -1,0 +1,40 @@
+{%  extends 'core/base.html' %}
+{%  load static  %}
+{%  block title  %}Profile Page{% endblock  %}
+{%  block content  %}
+
+<div class = "brain">
+    <a href = "{% url 'home'  %}" class = "cement">NETFLIX</a>
+</div>
+<div class = "hand">
+    <p class = "finger">Who's watching?</p>
+</div>
+
+<div>
+    <div class = "veins">
+        {% for profile in  profiles %}
+            <a href = "{%  url 'watch' profile.pk   %}" class = "eye">
+                <div class = "head">
+                    <p class = "nerve">{{profile.name | slice:":1"}}</p>
+                    <p class = "pulse">{{profile.name}}</p>
+                </div>
+            </a>
+        {% endfor   %}
+        <div>
+            {%  if profiles.count > 5 %}
+                <p>You can only add maximum of five user.</p>
+            {% else  %}
+                <a href = "{%  url 'create_profile'  %}" class = "skin">+</a>
+                <p class = "mouth">Add a profile</p>
+            {%  endif  %}
+        </div>
+    </div>
+    <div class = "bone">
+        <a href = "{% url 'manage_profiles'  %}" class = "cell">Manage Profiles</a>
+    </div>
+</div>
+
+
+
+
+{%  endblock  %}
